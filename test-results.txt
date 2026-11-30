@@ -1,0 +1,7 @@
+1440x900: scroll=0px
+1280x720: scroll=0px
+768x1024: scroll=0px
+390x844: scroll=0px
+320x568: scroll=0px
+844x390: scroll=0px
+PASS: desktop, mobile, keyboard, dialogue, repeated clicks, recovery, reduced motion, console
